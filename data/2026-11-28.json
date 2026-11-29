@@ -1,0 +1,52 @@
+{
+ "date": "2026-11-28",
+ "pc": {
+  "answer": "我在串呢",
+  "confidence": 0.9981,
+  "source": "https://mp.weixin.qq.com/s/vE7WJvTYE49upWvOvE89OA",
+  "title": "等等！有串子？！永劫无间 × 罗森联动11月30日正式开启",
+  "published_at": "2026-11-28T12:31:58+08:00",
+  "valid_until": "2026-11-29T18:00:00+08:00",
+  "claimable_until": "2026-12-01T18:00:00+08:00",
+  "captured_at": "2026-11-29T14:04:30+08:00",
+  "verified": null,
+  "verified_at": "",
+  "verify_note": "待验证",
+  "ocr": [
+   "今日金钥匙",
+   "我在串呢",
+   "每日金钥匙在次日下午6点前有效",
+   "雪龙2",
+   "使用方式",
+   "LONG2",
+   "点击公众号底部菜单",
+   "福利中心",
+   "每日金钥匙",
+   "输入金钥匙"
+  ]
+ },
+ "updated_at": "2026-11-29T14:04:39+08:00",
+ "mobile": {
+  "answer": "罗森联动",
+  "confidence": 0.9998,
+  "source": "https://mp.weixin.qq.com/s/18l0JQyXM1j0Y09tg6O8Qg",
+  "title": "等等！有串子？！永劫无间手游×罗森联动，11月30日正式开启！",
+  "published_at": "2026-11-28T12:12:53+08:00",
+  "valid_until": "2026-11-29T18:00:00+08:00",
+  "claimable_until": "2026-12-01T18:00:00+08:00",
+  "captured_at": "2026-11-29T14:04:39+08:00",
+  "verified": null,
+  "verified_at": "",
+  "verify_note": "待验证",
+  "ocr": [
+   "今日金钥匙",
+   "罗森联动",
+   "每日金钥匙在次日下午6点前有效",
+   "使用方式：",
+   "点击公众号底部菜单",
+   "福利中心",
+   "每日金钥匙",
+   "输入金钥匙"
+  ]
+ }
+}
