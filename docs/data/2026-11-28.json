@@ -9,9 +9,9 @@
   "valid_until": "2026-11-29T18:00:00+08:00",
   "claimable_until": "2026-12-01T18:00:00+08:00",
   "captured_at": "2026-11-29T14:04:30+08:00",
-  "verified": null,
-  "verified_at": "",
-  "verify_note": "待验证",
+  "verified": true,
+  "verified_at": "2026-11-29T17:40:03+08:00",
+  "verify_note": "已验证（青龙领取成功）",
   "ocr": [
    "今日金钥匙",
    "我在串呢",
@@ -25,7 +25,7 @@
    "输入金钥匙"
   ]
  },
- "updated_at": "2026-11-29T14:04:39+08:00",
+ "updated_at": "2026-11-29T17:40:08+08:00",
  "mobile": {
   "answer": "罗森联动",
   "confidence": 0.9998,
@@ -35,9 +35,9 @@
   "valid_until": "2026-11-29T18:00:00+08:00",
   "claimable_until": "2026-12-01T18:00:00+08:00",
   "captured_at": "2026-11-29T14:04:39+08:00",
-  "verified": null,
-  "verified_at": "",
-  "verify_note": "待验证",
+  "verified": false,
+  "verified_at": "2026-11-29T17:40:08+08:00",
+  "verify_note": "验证失败：金钥匙不正确",
   "ocr": [
    "今日金钥匙",
    "罗森联动",
