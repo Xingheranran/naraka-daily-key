@@ -1,0 +1,52 @@
+{
+ "date": "2026-11-30",
+ "pc": {
+  "answer": "劫杯开票",
+  "confidence": 0.983,
+  "source": "https://mp.weixin.qq.com/s/jrVTSEu_uYghuyUneCSErQ",
+  "title": "劫杯12月6日正式开票！谭维维空降单排总决赛，购票赠专属福利，来广州一同见证荣耀加冕！",
+  "published_at": "2026-11-30T17:57:08+08:00",
+  "valid_until": "2026-12-01T18:00:00+08:00",
+  "claimable_until": "2026-12-03T18:00:00+08:00",
+  "captured_at": "2026-12-01T00:07:04+08:00",
+  "verified": null,
+  "verified_at": "",
+  "verify_note": "待验证",
+  "ocr": [
+   "今日金钥匙",
+   "劫杯开票",
+   "每日金钥匙在次日下午6点前有效",
+   "雪龙2",
+   "使用方式",
+   "LONG2",
+   "点击公众号底部菜单",
+   "福利中心",
+   "每日金钥匙",
+   "输入金钥匙"
+  ]
+ },
+ "updated_at": "2026-12-01T00:07:16+08:00",
+ "mobile": {
+  "answer": "司南寻珍",
+  "confidence": 0.9913,
+  "source": "https://mp.weixin.qq.com/s/VyQIyVZfVhJ6Yac6vRpDMg",
+  "title": "仙人指路，指哪摸哪！司南车限时返场",
+  "published_at": "2026-11-30T19:26:42+08:00",
+  "valid_until": "2026-12-01T18:00:00+08:00",
+  "claimable_until": "2026-12-03T18:00:00+08:00",
+  "captured_at": "2026-12-01T00:07:16+08:00",
+  "verified": null,
+  "verified_at": "",
+  "verify_note": "待验证",
+  "ocr": [
+   "今日金钥匙",
+   "司南寻珍",
+   "每日金钥匙在次日下午6点前有效",
+   "使用方式：",
+   "点击公众号底部菜单",
+   "福利中心",
+   "每日金钥匙",
+   "输入金钥匙"
+  ]
+ }
+}
