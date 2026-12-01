@@ -1,30 +1,32 @@
 {
- "updated_at": "2026-12-01T01:40:09+08:00",
+ "updated_at": "2026-12-01T21:40:56+08:00",
  "current": {
-  "date": "2026-11-30",
-  "valid_until": "2026-12-01T18:00:00+08:00",
-  "updated_at": "2026-12-01T01:40:09+08:00",
-  "pc": {
-   "answer": "劫杯开票",
-   "verified": true,
-   "verify_note": "已验证（青龙领取成功）",
-   "verified_at": "2026-12-01T01:40:03+08:00"
-  },
+  "date": "2026-12-01",
+  "valid_until": "2026-12-02T18:00:00+08:00",
+  "updated_at": "2026-12-01T21:40:56+08:00",
   "mobile": {
-   "answer": "司南寻珍",
-   "verified": true,
-   "verify_note": "已验证（青龙领取成功）",
-   "verified_at": "2026-12-01T01:40:09+08:00"
+   "answer": "覆面超模",
+   "verified": null,
+   "verify_note": "待验证",
+   "verified_at": ""
   }
  },
  "days": [
+  {
+   "date": "2026-12-01",
+   "pc": "",
+   "mobile": "覆面超模",
+   "valid_until": "2026-12-02T18:00:00+08:00",
+   "verified": null,
+   "updated_at": "2026-12-01T21:40:56+08:00"
+  },
   {
    "date": "2026-11-30",
    "pc": "劫杯开票",
    "mobile": "司南寻珍",
    "valid_until": "2026-12-01T18:00:00+08:00",
-   "verified": true,
-   "updated_at": "2026-12-01T01:40:09+08:00"
+   "verified": false,
+   "updated_at": "2026-12-01T21:40:09+08:00"
   },
   {
    "date": "2026-11-29",
