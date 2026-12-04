@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-03",
+ "pc": {
+  "answer": "版本更新",
+  "confidence": 0.9873,
+  "source": "https://mp.weixin.qq.com/s/HBD-_LsTCvP5XDWNCQ8fFg",
+  "title": "胡桃大厨登场，吃了绝不烧心！新版本今日开启，自选宝箱、超可爱胡桃头像等你来拿",
+  "published_at": "2026-12-03T11:03:56+08:00",
+  "valid_until": "2026-12-04T18:00:00+08:00",
+  "claimable_until": "2026-12-06T18:00:00+08:00",
+  "captured_at": "2026-12-04T17:38:03+08:00",
+  "verified": null,
+  "verified_at": "",
+  "verify_note": "待验证",
+  "ocr": [
+   "今日金钥匙",
+   "版本更新",
+   "每日金钥匙在次日下午6点前有效",
+   "使用方式：",
+   "点击公众号底部菜单",
+   "福利中心",
+   "每日金钥匙",
+   "输入金钥匙"
+  ]
+ },
+ "updated_at": "2026-12-04T17:38:12+08:00",
+ "mobile": {
+  "answer": "电子寻味",
+  "confidence": 0.9981,
+  "source": "https://mp.weixin.qq.com/s/qfWAr1IUgIxku5lnzMiWBQ",
+  "title": "胡桃，率先出锅！",
+  "published_at": "2026-12-03T12:45:49+08:00",
+  "valid_until": "2026-12-04T18:00:00+08:00",
+  "claimable_until": "2026-12-06T18:00:00+08:00",
+  "captured_at": "2026-12-04T17:38:12+08:00",
+  "verified": null,
+  "verified_at": "",
+  "verify_note": "待验证",
+  "ocr": [
+   "今日金钥匙",
+   "电子寻味",
+   "每日金钥匙在次日下午6点前有效",
+   "使用方式：",
+   "点击公众号底部菜单",
+   "福利中心",
+   "每日金钥匙",
+   "输入金钥匙"
+  ]
+ }
+}
