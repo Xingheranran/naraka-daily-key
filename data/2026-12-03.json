@@ -23,7 +23,7 @@
    "输入金钥匙"
   ]
  },
- "updated_at": "2026-12-04T17:40:03+08:00",
+ "updated_at": "2026-12-04T17:40:08+08:00",
  "mobile": {
   "answer": "电子寻味",
   "confidence": 0.9981,
@@ -33,9 +33,9 @@
   "valid_until": "2026-12-04T18:00:00+08:00",
   "claimable_until": "2026-12-06T18:00:00+08:00",
   "captured_at": "2026-12-04T17:38:12+08:00",
-  "verified": null,
-  "verified_at": "",
-  "verify_note": "待验证",
+  "verified": true,
+  "verified_at": "2026-12-04T17:40:08+08:00",
+  "verify_note": "已验证（青龙领取成功）",
   "ocr": [
    "今日金钥匙",
    "电子寻味",
