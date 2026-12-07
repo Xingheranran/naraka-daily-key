@@ -1,16 +1,6 @@
 {
  "updated_at": "2026-12-05T01:40:05+08:00",
- "current": {
-  "date": "2026-12-04",
-  "valid_until": "2026-12-05T18:00:00+08:00",
-  "updated_at": "2026-12-05T01:40:05+08:00",
-  "mobile": {
-   "answer": "商城上新",
-   "verified": true,
-   "verify_note": "已验证（青龙领取成功）",
-   "verified_at": "2026-12-05T01:40:05+08:00"
-  }
- },
+ "current": null,
  "days": [
   {
    "date": "2026-12-04",
