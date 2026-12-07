@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-07",
+ "pc": {
+  "answer": "嘉年华",
+  "confidence": 0.999,
+  "source": "https://mp.weixin.qq.com/s/C4FvIvr95b39CU4Ix31INg",
+  "title": "广州，振係劲！12月18~21日，咏武斗剑嘉年华就等您来！",
+  "published_at": "2026-12-07T20:49:18+08:00",
+  "valid_until": "2026-12-08T18:00:00+08:00",
+  "claimable_until": "2026-12-10T18:00:00+08:00",
+  "captured_at": "2026-12-08T00:54:25+08:00",
+  "verified": null,
+  "verified_at": "",
+  "verify_note": "待验证",
+  "ocr": [
+   "今日金钥匙",
+   "嘉年华",
+   "每日金钥匙在次日下午6点前有效",
+   "使用方式：",
+   "点击公众号底部菜单",
+   "福利中心",
+   "每日金钥匙",
+   "输入金钥匙"
+  ]
+ },
+ "updated_at": "2026-12-08T00:54:33+08:00",
+ "mobile": {
+  "answer": "共振广州",
+  "confidence": 0.9996,
+  "source": "https://mp.weixin.qq.com/s/zh3_uGsUYMS6pM0rFfl2AA",
+  "title": "广州，振係劲！为您打造的蓬莱岛就在广州！",
+  "published_at": "2026-12-07T21:08:42+08:00",
+  "valid_until": "2026-12-08T18:00:00+08:00",
+  "claimable_until": "2026-12-10T18:00:00+08:00",
+  "captured_at": "2026-12-08T00:54:33+08:00",
+  "verified": null,
+  "verified_at": "",
+  "verify_note": "待验证",
+  "ocr": [
+   "今日金钥匙",
+   "共振广州",
+   "每日金钥匙在次日下午6点前有效",
+   "使用方式：",
+   "点击公众号底部菜单",
+   "福利中心",
+   "每日金钥匙",
+   "输入金钥匙"
+  ]
+ }
+}
