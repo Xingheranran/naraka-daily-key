@@ -1,30 +1,38 @@
 {
- "updated_at": "2026-12-08T01:40:09+08:00",
+ "updated_at": "2026-12-08T21:40:49+08:00",
  "current": {
-  "date": "2026-12-07",
-  "valid_until": "2026-12-08T18:00:00+08:00",
-  "updated_at": "2026-12-08T01:40:09+08:00",
+  "date": "2026-12-08",
+  "valid_until": "2026-12-09T18:00:00+08:00",
+  "updated_at": "2026-12-08T21:40:49+08:00",
   "pc": {
-   "answer": "嘉年华",
-   "verified": true,
-   "verify_note": "已验证（青龙领取成功）",
-   "verified_at": "2026-12-08T01:40:03+08:00"
+   "answer": "场贩情报",
+   "verified": null,
+   "verify_note": "待验证",
+   "verified_at": ""
   },
   "mobile": {
-   "answer": "共振广州",
-   "verified": true,
-   "verify_note": "已验证（青龙领取成功）",
-   "verified_at": "2026-12-08T01:40:09+08:00"
+   "answer": "场贩情报",
+   "verified": null,
+   "verify_note": "待验证",
+   "verified_at": ""
   }
  },
  "days": [
+  {
+   "date": "2026-12-08",
+   "pc": "场贩情报",
+   "mobile": "场贩情报",
+   "valid_until": "2026-12-09T18:00:00+08:00",
+   "verified": null,
+   "updated_at": "2026-12-08T21:40:49+08:00"
+  },
   {
    "date": "2026-12-07",
    "pc": "嘉年华",
    "mobile": "共振广州",
    "valid_until": "2026-12-08T18:00:00+08:00",
-   "verified": true,
-   "updated_at": "2026-12-08T01:40:09+08:00"
+   "verified": false,
+   "updated_at": "2026-12-08T21:40:09+08:00"
   },
   {
    "date": "2026-12-04",
