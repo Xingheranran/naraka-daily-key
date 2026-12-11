@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-11",
+ "pc": {
+  "answer": "振不一样",
+  "confidence": 0.9978,
+  "source": "https://mp.weixin.qq.com/s/IJR87wlzfPzDQal63fQ7VA",
+  "title": "千人落地架！万人剧本杀！这次嘉年华，你振的振的振的要来！",
+  "published_at": "2026-12-11T20:45:27+08:00",
+  "valid_until": "2026-12-12T18:00:00+08:00",
+  "claimable_until": "2026-12-14T18:00:00+08:00",
+  "captured_at": "2026-12-12T01:07:52+08:00",
+  "verified": null,
+  "verified_at": "",
+  "verify_note": "待验证",
+  "ocr": [
+   "今日金钥匙",
+   "振不一样",
+   "每日金钥匙在次日下午6点前有效",
+   "使用方式：",
+   "点击公众号底部菜单",
+   "福利中心",
+   "每日金钥匙",
+   "输入金钥匙"
+  ]
+ },
+ "updated_at": "2026-12-12T01:07:59+08:00",
+ "mobile": {
+  "answer": "咏武嘉年华",
+  "confidence": 0.999,
+  "source": "https://mp.weixin.qq.com/s/6vNZEH5HikJPrBYnvArB2g",
+  "title": "千人落地架！万人剧本杀！这次嘉年华，你振的振的振的要来！",
+  "published_at": "2026-12-11T20:39:56+08:00",
+  "valid_until": "2026-12-12T18:00:00+08:00",
+  "claimable_until": "2026-12-14T18:00:00+08:00",
+  "captured_at": "2026-12-12T01:07:59+08:00",
+  "verified": null,
+  "verified_at": "",
+  "verify_note": "待验证",
+  "ocr": [
+   "今日金钥匙",
+   "咏武嘉年华",
+   "每日金钥匙在次日下午6点前有效",
+   "使用方式",
+   "点击公众号底部菜单",
+   "福利中心",
+   "每日金钥匙",
+   "输入金钥匙"
+  ]
+ }
+}
