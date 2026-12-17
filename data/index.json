@@ -1,17 +1,11 @@
 {
- "updated_at": "2026-12-17T21:47:01+08:00",
+ "updated_at": "2026-12-18T01:40:55+08:00",
  "current": {
-  "date": "2026-12-16",
-  "valid_until": "2026-12-17T18:00:00+08:00",
-  "updated_at": "2026-12-17T21:47:01+08:00",
-  "pc": {
-   "answer": "海量宝箱",
-   "verified": null,
-   "verify_note": "待验证",
-   "verified_at": ""
-  },
+  "date": "2026-12-17",
+  "valid_until": "2026-12-18T18:00:00+08:00",
+  "updated_at": "2026-12-18T01:40:55+08:00",
   "mobile": {
-   "answer": "瑞霖宝箱",
+   "answer": "金牌射手",
    "verified": null,
    "verify_note": "待验证",
    "verified_at": ""
@@ -19,12 +13,20 @@
  },
  "days": [
   {
+   "date": "2026-12-17",
+   "pc": "",
+   "mobile": "金牌射手",
+   "valid_until": "2026-12-18T18:00:00+08:00",
+   "verified": null,
+   "updated_at": "2026-12-18T01:40:55+08:00"
+  },
+  {
    "date": "2026-12-16",
    "pc": "海量宝箱",
    "mobile": "瑞霖宝箱",
    "valid_until": "2026-12-17T18:00:00+08:00",
-   "verified": null,
-   "updated_at": "2026-12-17T21:47:01+08:00"
+   "verified": false,
+   "updated_at": "2026-12-18T01:40:09+08:00"
   },
   {
    "date": "2026-12-11",
