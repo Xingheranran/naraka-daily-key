@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-16",
+ "pc": {
+  "answer": "海量宝箱",
+  "confidence": 0.9986,
+  "source": "https://mp.weixin.qq.com/s/RKKNnfmLVU8Li0AqGVXUvA",
+  "title": "70个箱子你收好，抓住这个最适合拉你朋友入坑的机会！",
+  "published_at": "2026-12-16T18:32:46+08:00",
+  "valid_until": "2026-12-17T18:00:00+08:00",
+  "claimable_until": "2026-12-19T18:00:00+08:00",
+  "captured_at": "2026-12-17T21:46:54+08:00",
+  "verified": null,
+  "verified_at": "",
+  "verify_note": "待验证",
+  "ocr": [
+   "今日金钥匙",
+   "海量宝箱",
+   "每日金钥匙在次日下午6点前有效",
+   "使用方式：",
+   "点击公众号底部菜单",
+   "福利中心",
+   "每日金钥匙",
+   "输入金钥匙"
+  ]
+ },
+ "updated_at": "2026-12-17T21:47:01+08:00",
+ "mobile": {
+  "answer": "瑞霖宝箱",
+  "confidence": 0.9996,
+  "source": "https://mp.weixin.qq.com/s/MYreapwsQF4YXqc395AbQA",
+  "title": "140个宝箱收好，抓住这个最适合拉人入坑的机会！",
+  "published_at": "2026-12-16T18:34:01+08:00",
+  "valid_until": "2026-12-17T18:00:00+08:00",
+  "claimable_until": "2026-12-19T18:00:00+08:00",
+  "captured_at": "2026-12-17T21:47:01+08:00",
+  "verified": null,
+  "verified_at": "",
+  "verify_note": "待验证",
+  "ocr": [
+   "今日金钥匙",
+   "瑞霖宝箱",
+   "每日金钥匙在次日下午6点前有效",
+   "使用方式",
+   "点击公众号底部菜单",
+   "福利中心",
+   "每日金钥匙",
+   "输入金钥匙"
+  ]
+ }
+}
