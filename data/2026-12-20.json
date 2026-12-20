@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-20",
+ "pc": {
+  "answer": "雾山五行",
+  "confidence": 0.9982,
+  "source": "https://mp.weixin.qq.com/s/gBDpGt2kLphGUAIbHh8vlw",
+  "title": "包体少了20G，号上却多了16个宝箱？明天《雾山五行》联动上线，咏武版本直接燃起来！",
+  "published_at": "2026-12-20T23:17:50+08:00",
+  "valid_until": "2026-12-21T18:00:00+08:00",
+  "claimable_until": "2026-12-23T18:00:00+08:00",
+  "captured_at": "2026-12-21T00:04:49+08:00",
+  "verified": null,
+  "verified_at": "",
+  "verify_note": "待验证",
+  "ocr": [
+   "今日金钥匙",
+   "雾山五行",
+   "每日金钥匙在次日下午6点前有效",
+   "使用方式：",
+   "点击公众号底部菜单",
+   "福利中心",
+   "每日金钥匙",
+   "输入金钥匙"
+  ]
+ },
+ "updated_at": "2026-12-21T00:04:57+08:00",
+ "mobile": {
+  "answer": "雾山五行",
+  "confidence": 0.9991,
+  "source": "https://mp.weixin.qq.com/s/xVyw3VHqScPjkLoGWRvf-w",
+  "title": "宝箱上号领！永劫国漫全明星企划正式开启！",
+  "published_at": "2026-12-20T23:19:14+08:00",
+  "valid_until": "2026-12-21T18:00:00+08:00",
+  "claimable_until": "2026-12-23T18:00:00+08:00",
+  "captured_at": "2026-12-21T00:04:57+08:00",
+  "verified": null,
+  "verified_at": "",
+  "verify_note": "待验证",
+  "ocr": [
+   "今日金钥匙",
+   "雾山五行",
+   "每日金钥匙在次日下午6点前有效",
+   "使用方式",
+   "点击公众号底部菜单",
+   "福利中心",
+   "每日金钥匙",
+   "输入金钥匙"
+  ]
+ }
+}

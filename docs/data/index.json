@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-18T05:40:04+08:00",
- "current": null,
+ "updated_at": "2026-12-21T00:04:57+08:00",
+ "current": {
+  "date": "2026-12-20",
+  "valid_until": "2026-12-21T18:00:00+08:00",
+  "updated_at": "2026-12-21T00:04:57+08:00",
+  "pc": {
+   "answer": "雾山五行",
+   "verified": null,
+   "verify_note": "待验证",
+   "verified_at": ""
+  },
+  "mobile": {
+   "answer": "雾山五行",
+   "verified": null,
+   "verify_note": "待验证",
+   "verified_at": ""
+  }
+ },
  "days": [
+  {
+   "date": "2026-12-20",
+   "pc": "雾山五行",
+   "mobile": "雾山五行",
+   "valid_until": "2026-12-21T18:00:00+08:00",
+   "verified": null,
+   "updated_at": "2026-12-21T00:04:57+08:00"
+  },
   {
    "date": "2026-12-17",
    "pc": "",
