@@ -1,16 +1,6 @@
 {
  "updated_at": "2026-12-18T05:40:04+08:00",
- "current": {
-  "date": "2026-12-17",
-  "valid_until": "2026-12-18T18:00:00+08:00",
-  "updated_at": "2026-12-18T05:40:04+08:00",
-  "mobile": {
-   "answer": "金牌射手",
-   "verified": true,
-   "verify_note": "已验证（青龙领取成功）",
-   "verified_at": "2026-12-18T05:40:04+08:00"
-  }
- },
+ "current": null,
  "days": [
   {
    "date": "2026-12-17",
