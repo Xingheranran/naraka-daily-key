@@ -1,17 +1,31 @@
 {
- "updated_at": "2026-12-25T01:40:04+08:00",
+ "updated_at": "2026-12-25T20:33:57+08:00",
  "current": {
-  "date": "2026-12-24",
-  "valid_until": "2026-12-25T18:00:00+08:00",
-  "updated_at": "2026-12-25T01:40:04+08:00",
+  "date": "2026-12-25",
+  "valid_until": "2026-12-26T18:00:00+08:00",
+  "updated_at": "2026-12-25T20:33:57+08:00",
+  "pc": {
+   "answer": "高校赛",
+   "verified": null,
+   "verify_note": "待验证",
+   "verified_at": ""
+  },
   "mobile": {
-   "answer": "新季指南",
-   "verified": true,
-   "verify_note": "已验证（青龙领取成功）",
-   "verified_at": "2026-12-25T01:40:04+08:00"
+   "answer": "高校赛",
+   "verified": null,
+   "verify_note": "待验证",
+   "verified_at": ""
   }
  },
  "days": [
+  {
+   "date": "2026-12-25",
+   "pc": "高校赛",
+   "mobile": "高校赛",
+   "valid_until": "2026-12-26T18:00:00+08:00",
+   "verified": null,
+   "updated_at": "2026-12-25T20:33:57+08:00"
+  },
   {
    "date": "2026-12-24",
    "pc": "",

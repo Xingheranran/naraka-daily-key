@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-25",
+ "pc": {
+  "answer": "高校赛",
+  "confidence": 0.9879,
+  "source": "https://mp.weixin.qq.com/s/lMmi5U4LN4RwQmz7mU2hug",
+  "title": "这一次，武汉见！高校赛总决赛线下观赛福利&指南请查收！",
+  "published_at": "2026-12-25T18:30:00+08:00",
+  "valid_until": "2026-12-26T18:00:00+08:00",
+  "claimable_until": "2026-12-28T18:00:00+08:00",
+  "captured_at": "2026-12-25T20:33:49+08:00",
+  "verified": null,
+  "verified_at": "",
+  "verify_note": "待验证",
+  "ocr": [
+   "今日金钥匙",
+   "高校赛",
+   "每日金钥匙在次日下午6点前有效",
+   "使用方式：",
+   "点击公众号底部菜单",
+   "福利中心",
+   "每日金钥匙",
+   "输入金钥匙"
+  ]
+ },
+ "updated_at": "2026-12-25T20:33:57+08:00",
+ "mobile": {
+  "answer": "高校赛",
+  "confidence": 0.9861,
+  "source": "https://mp.weixin.qq.com/s/8oZPknfagj-kt6B9u-Fjyg",
+  "title": "同学，高校赛总决赛线下观赛福利&指南请查收！1月3日武汉见！",
+  "published_at": "2026-12-25T18:30:00+08:00",
+  "valid_until": "2026-12-26T18:00:00+08:00",
+  "claimable_until": "2026-12-28T18:00:00+08:00",
+  "captured_at": "2026-12-25T20:33:57+08:00",
+  "verified": null,
+  "verified_at": "",
+  "verify_note": "待验证",
+  "ocr": [
+   "今日金钥匙",
+   "高校赛",
+   "每日金钥匙在次日下午6点前有效",
+   "使用方式",
+   "点击公众号底部菜单",
+   "福利中心",
+   "每日金钥匙",
+   "输入金钥匙"
+  ]
+ }
+}
