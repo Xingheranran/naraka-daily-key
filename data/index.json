@@ -1,23 +1,31 @@
 {
- "updated_at": "2026-12-25T21:40:10+08:00",
+ "updated_at": "2026-12-28T02:01:20+08:00",
  "current": {
-  "date": "2026-12-25",
-  "valid_until": "2026-12-26T18:00:00+08:00",
-  "updated_at": "2026-12-25T21:40:10+08:00",
+  "date": "2026-12-27",
+  "valid_until": "2026-12-28T18:00:00+08:00",
+  "updated_at": "2026-12-28T02:01:20+08:00",
   "pc": {
-   "answer": "高校赛",
-   "verified": true,
-   "verify_note": "已验证（青龙领取成功）",
-   "verified_at": "2026-12-25T21:40:03+08:00"
+   "answer": "开武魂",
+   "verified": null,
+   "verify_note": "待验证",
+   "verified_at": ""
   },
   "mobile": {
-   "answer": "高校赛",
-   "verified": true,
-   "verify_note": "已验证（青龙领取成功）",
-   "verified_at": "2026-12-25T21:40:10+08:00"
+   "answer": "斗罗大陆",
+   "verified": null,
+   "verify_note": "待验证",
+   "verified_at": ""
   }
  },
  "days": [
+  {
+   "date": "2026-12-27",
+   "pc": "开武魂",
+   "mobile": "斗罗大陆",
+   "valid_until": "2026-12-28T18:00:00+08:00",
+   "verified": null,
+   "updated_at": "2026-12-28T02:01:20+08:00"
+  },
   {
    "date": "2026-12-25",
    "pc": "高校赛",
