@@ -1,17 +1,31 @@
 {
- "updated_at": "2026-12-29T04:15:27+08:00",
+ "updated_at": "2026-12-30T16:18:35+08:00",
  "current": {
-  "date": "2026-12-28",
-  "valid_until": "2026-12-29T18:00:00+08:00",
-  "updated_at": "2026-12-29T04:15:27+08:00",
+  "date": "2026-12-30",
+  "valid_until": "2026-12-31T18:00:00+08:00",
+  "updated_at": "2026-12-30T16:18:35+08:00",
+  "pc": {
+   "answer": "金曦赛季",
+   "verified": null,
+   "verify_note": "待验证",
+   "verified_at": ""
+  },
   "mobile": {
-   "answer": "金曦宝卷",
+   "answer": "金曦赛季",
    "verified": true,
    "verify_note": "今日任务已完成",
-   "verified_at": "2026-12-29T04:15:27+08:00"
+   "verified_at": "2026-12-30T16:18:35+08:00"
   }
  },
  "days": [
+  {
+   "date": "2026-12-30",
+   "pc": "金曦赛季",
+   "mobile": "金曦赛季",
+   "valid_until": "2026-12-31T18:00:00+08:00",
+   "verified": null,
+   "updated_at": "2026-12-30T16:18:35+08:00"
+  },
   {
    "date": "2026-12-28",
    "pc": "",
