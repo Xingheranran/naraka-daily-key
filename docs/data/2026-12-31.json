@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-31",
+ "mobile": {
+  "answer": "故事征集",
+  "confidence": 0.9975,
+  "source": "https://mp.weixin.qq.com/s/EB4TkKLPJ2spOC4hJR_F6w",
+  "title": "年末通报：查出一批借双排偷偷谈婚论嫁的玩家！",
+  "published_at": "2026-12-31T19:10:16+08:00",
+  "valid_until": "2027-01-01T18:00:00+08:00",
+  "claimable_until": "2027-01-03T18:00:00+08:00",
+  "captured_at": "2026-12-31T21:40:53+08:00",
+  "verified": null,
+  "verified_at": "",
+  "verify_note": "待验证",
+  "ocr": [
+   "今日金钥匙",
+   "故事征集",
+   "每日金钥匙在次日下午6点前有效",
+   "使用方式：",
+   "点击公众号底部菜单",
+   "福利中心",
+   "每日金钥匙",
+   "输入金钥匙"
+  ]
+ },
+ "updated_at": "2026-12-31T21:40:53+08:00"
+}
